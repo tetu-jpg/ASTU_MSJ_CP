@@ -1,0 +1,10 @@
+s=input()
+lists=["H","Q","9"]
+flag=False
+for i in s:
+    if i in lists:
+        flag=True
+if flag:
+    print("YES")
+else:
+    print("NO")
