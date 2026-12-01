@@ -1,0 +1,9 @@
+a,b=map(int,input().split())
+if a %2==0:
+    n=a/2
+else:
+    n=(a+1)/2
+if b>n:
+    print((b-n)*2)
+else:
+    print(2*b -1)
