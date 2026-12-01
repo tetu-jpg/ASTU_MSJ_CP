@@ -1,0 +1,9 @@
+s=input()
+lists=["A","O","Y","E","U","I"]
+result=[]
+for i in s:
+    if i.upper() not in lists:
+        result.append(".")
+        result.append(i.lower())
+results="".join(result)
+print(results)
