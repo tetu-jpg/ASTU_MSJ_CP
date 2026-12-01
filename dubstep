@@ -1,0 +1,4 @@
+s=input().upper()
+result=s.replace("WUB"," ")
+results=" ".join(result.split())
+print(results.lstrip())
