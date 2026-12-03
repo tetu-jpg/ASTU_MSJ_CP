@@ -1,0 +1,11 @@
+n=int(input())
+for _ in range(n):
+    x=int(input())
+    if x <=1399:
+        print("Division 4")
+    elif x>=1400 and x<=1599:
+        print("Division 3")
+    elif x>=1600 and x<=1899:
+        print("Division 2")
+    else:
+        print("Division 1")
