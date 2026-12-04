@@ -1,0 +1,19 @@
+n=int(input())
+lists=[]
+result=[]
+flag=False
+for _ in range(n):
+    x=list(map(int,input().split()))
+    lists.append(x)
+for i in range(3):
+    a=0
+    for j in range(n):
+        a+=lists[j][i]
+    result.append(a)
+for i in result:
+    if i!=0:
+        flag=True
+if flag:
+    print("NO")
+else:
+    print("YES")
