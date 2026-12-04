@@ -1,0 +1,13 @@
+n=int(input())
+for _ in range(n):
+    num=input()
+    x=0
+    y=0
+    for i in range(3):
+        x+=int(num[i])
+    for i in range(5,2,-1):
+        y+=int(num[i])
+    if x==y:
+        print("YES")
+    else:
+        print("NO")
