@@ -1,0 +1,26 @@
+n=int(input())
+a=list(map(int,input().split()))
+serja=0
+dema=0
+l=0
+r=n-1
+while l <= r :
+    if a[l] < a[r]:
+        serja+=a[r]
+        r-=1
+    else:
+        serja+=a[l]
+        l+=1
+    if l>r:
+        break
+    if a[l] < a[r]:
+        dema+=a[r]
+        r-=1
+    else:
+        dema+=a[l]
+        l+=1
+print(serja , dema)
+
+
+    
+
