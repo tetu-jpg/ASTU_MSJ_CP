@@ -1,0 +1,8 @@
+n=int(input())
+for _ in range(n):
+    s=input()
+    lowers=s.lower()
+    if lowers=="yes":
+        print("YES")
+    else:
+        print("NO")
