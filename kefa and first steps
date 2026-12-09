@@ -1,0 +1,13 @@
+n=int(input())
+lists=list(map(int,input().split()))
+count=1
+counter=1
+for i in range(1,len(lists)):
+    if lists[i]>=lists[i-1]:
+        count+=1
+    else:
+        counter=max(count,counter)
+        count=1
+result=max(count,counter)
+print(result)
+
