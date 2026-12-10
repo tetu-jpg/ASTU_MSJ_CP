@@ -1,0 +1,15 @@
+n=int(input())
+nums=set(str(n))
+flag=False
+a=["4","7"]
+if n%4==0 or n%7==0:
+    print("YES")
+    exit()
+for i in nums:
+    if i not in ("4","7"):
+        flag=True
+
+if flag:
+    print("NO")
+else:
+    print("YES")
