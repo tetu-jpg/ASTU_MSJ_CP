@@ -8,7 +8,7 @@ class Solution(object):
             sor.append(sorted(i))
 
         visited = [False] * d
-        ss = []
+        strings = []
 
         
         for i in range(d):
@@ -24,6 +24,6 @@ class Solution(object):
                     r.append(strs[j])
                     visited[j] = True
 
-            ss.append(r)
+            strings.append(r)
 
-        return ss
+        return strings
