@@ -1,0 +1,22 @@
+n,m=map(int,input().split())
+a=list(map(int,input().split()))
+x=sorted(a)
+count=0
+y=reversed(x)
+if a==x:
+    count=a[-1]-1
+elif a==y:
+    sets=set(y)
+
+    count+=(n-1)*len(sets)
+else:
+    for i in range(len(a)-1):
+        if a[i]<a[i+1]:
+            count+=a[i+1]-a[i]
+        elif a[i]>a[i+1]:
+            count+=n-1
+        else:
+            count+=0
+
+print(count)
+
