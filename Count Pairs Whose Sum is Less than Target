@@ -12,6 +12,7 @@ class Solution(object):
             for j in range(x,r):
                 if nums[i]+nums[j] < target:
                    count+=1
+                   
         return count
               
         
