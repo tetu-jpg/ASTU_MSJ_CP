@@ -1,0 +1,13 @@
+t=int(input())
+for _ in range(t):
+    maxi=0
+    cout=0
+    n=int(input())
+    a=list(map(int,input().split()))
+    for i in range(len(a)):
+        if a[i]==0:
+            cout+=1
+            maxi=max(maxi,cout)
+        else:
+            cout=0
+    print(maxi)
